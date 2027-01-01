@@ -32,16 +32,16 @@ TRACE includes four main areas:
 
 ## Tech stack
 
-- **Flutter / Dart** — cross-platform application UI
-- **Riverpod** — state management
-- **GoRouter** — navigation
-- **Drift + SQLite** — local structured storage
-- **flutter_map + OpenStreetMap** — map display
-- **Geolocator** — user-requested location access
-- **image_picker** — photo selection
-- **path_provider** — app-managed file storage
-- **share_plus** — sharing memories and JSON exports
-- **UUID / intl** — identifiers and date formatting
+- **Flutter / Dart** - cross-platform application UI
+- **Riverpod** - state management
+- **GoRouter** - navigation
+- **Drift + SQLite** - local structured storage
+- **flutter_map + OpenStreetMap** - map display
+- **Geolocator** - user-requested location access
+- **image_picker** - photo selection
+- **path_provider** - app-managed file storage
+- **share_plus** - sharing memories and JSON exports
+- **UUID / intl** - identifiers and date formatting
 
 ### Architecture
 
@@ -61,45 +61,6 @@ Drift / SQLite        App documents storage
 ```
 
 Memory records and metadata are stored in a local SQLite database. Selected photos are copied into the app's private documents directory; the database stores the copied file name rather than relying on the original photo-picker path.
-
-## Getting started
-
-### Requirements
-
-- Flutter SDK and Dart SDK compatible with the project
-- Android development toolchain (Android SDK and an emulator or device)
-- A connected Android device or configured emulator
-
-### Set up the project
-
-The supplied `setup.sh` script creates the Flutter platform scaffold, adds the project dependencies, generates Drift code, and applies the Android permissions used by the app.
-
-From the project root:
-
-```bash
-sh setup.sh
-```
-
-Then run:
-
-```bash
-flutter run
-```
-
-### Run checks
-
-```bash
-flutter analyze
-flutter test
-```
-
-### Build an Android release
-
-```bash
-flutter build apk --release
-```
-
-Before distributing a release build, configure your own Android signing key and release signing settings. Do not distribute a build signed with a debug key.
 
 ## Privacy and data handling
 
@@ -139,7 +100,6 @@ lib/
     ├── images/          # App-managed photo storage
     └── location/        # Location permission and position
 test/                    # Repository and app tests
-setup.sh                 # Initial Flutter project setup
 ```
 
 ## Current limitations
